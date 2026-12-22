@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0",
+  "notes": "Editor della mail nuovo, font e sfondi, pulsanti personalizzabili, link nel testo, cancellazione dalla lista.",
+  "pub_date": "2026-12-22T21:25:16.862Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNEdIaVc2SXFkb2tZUGR5NjNVazBkc3dERDJvSUhYVVVrZ0l0UjQrYzdEMDVtRkNaVGlGN1RtSzJNSE45aHAvN2crdEh4YXlTcTVHT1BKS3Nma0o3UzduaCtpZVl0c2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc0NzE2CWZpbGU6UGFydHlTbWFzaGVyXzMuMC4wX3g2NC1zZXR1cC5leGUKei9HRVVzY09mdUdKQlNyampRWE9WVG9iYnVDdkU0WStJS0xnTys4Y200UExGZDc4WE14R1dQMXNjanZ2a0Yza3dQQUZPMU5FVElNT3QzaktvME5qQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/lucasuperman-spec/party-smasher-aggiornamenti/main/PartySmasher_3.0.0_x64-setup.exe"
+    }
+  }
+}
