@@ -1,2 +1,3 @@
-# party-smasher-aggiornamenti
-Installer e aggiornamenti di Party Smasher
+# Party Smasher — aggiornamenti
+
+Qui ci sono solo i file di installazione di Party Smasher. L'app li legge da sola quando si preme «Aggiorna».
